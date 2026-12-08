@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            KUCHUPUCHU FOODS
+        </title>
+        <style>
+            .tagline {
+                background-color: rgb(115, 168, 185);
+                color: bisque;
+                margin-left: 400px;
+                margin-right: 400px;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+            .heading {
+                background-color:rgb(165, 115, 185) ;
+                color: blanchedalmond;
+                margin-left: 250px;
+                margin-right: 250px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+            .searchbar {
+                color: rgb(236, 140, 14);
+                background-color: antiquewhite;
+                margin-left: 400px;
+                margin-right: 400px;
+            }
+            .search-default {
+                color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 align="center" class="heading">KUCHU PUCHU FAST FOODS</h1>
+        <h2 align="center" class="tagline">No Time To Cook?
+            We Got You
+        </h2>
+        <hr>
+        <h4>
+            Categories
+        </h4>
+        <search align="center" class="searchbar">
+            <form action="/search" method="get">
+                <label for="item-search" class="search-default">Search the item</label>
+                <input type="search" id="item-search" name="q" placeholder="Search......." required>
+                <button type="submit">Search</button>
+            </form>
+        </search>
+    <label for="category-select">Choose Category</label>
+    <select id="category-select" name="category"> 
+        <option value="">-- Select Category --</option>
+        <optgroup label="NON VEG FOODS">
+            <option value="chicken1">Chicken FriedRice</option>
+            <option value="chicken2"> Special Chicken FriedRice</option>
+        </optgroup>
+        <optgroup label="VEG FOODS">
+            <option value="Veg1">Gobi Rice</option>
+            <option value="Veg2">Veg FriedRice</option>
+        </optgroup>
+    </select>
+    </body>
+</html>
